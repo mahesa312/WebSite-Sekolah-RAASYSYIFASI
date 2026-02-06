@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Sekolah - Sekolah MI</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <style>
+        .structure-box {
+            border: 2px solid black;
+            padding: 10px;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        .line {
+            width: 2px;
+            background-color: black;
+            height: 20px;
+            margin: 0 auto;
+        }
+        .horizontal-line {
+            border-top: 2px solid black;
+            width: 100%;
+            margin: 0;
+        }
+        .title {
+            background-color: #cce5ff;
+            padding: 10px;
+            font-weight: bold;
+            text-align: center;
+        }
+        .image-container img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+        }
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .line, .horizontal-line {
+                display: none;
+            }
+            .structure-box {
+                margin: 0 auto 15px auto;
+            }
+            .title h2 {
+                font-size: 1.5rem;
+            }
+        }
+        /* Set height of the map */
+        #map {
+            width: 100%;
+            height: 400px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-success text-white">
+        <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
+            <a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none">
+                <img src="images/logo MI.png" class="me-2" alt="Logo MI Sidamulya" width="50">
+                <span class="fs-4">MI Sidamulya</span>
+            </a>
+            <ul class="nav nav-pills">
+                <li class="nav-item"><a href="index.html" class="nav-link text-white">Beranda</a></li>
+                <li class="nav-item"><a href="profil.html" class="nav-link active bg-dark ">Profil Sekolah</a></li>
+                <li class="nav-item"><a href="akademik.html" class="nav-link text-white">Akademis</a></li>
+                <li class="nav-item"><a href="kegiatan.html" class="nav-link text-white">Kegiatan</a></li>
+                <li class="nav-item"><a href="galeri.html" class="nav-link text-white">Galeri</a></li>
+                <li class="nav-item"><a href="kontak.html" class="nav-link text-white">Kontak</a></li>
+            </ul>
+        </header>
+    </div>
+
+    <div class="container mt-4">
+        <div class="card p-5 shadow">
+            <h2>Tentang Sekolah</h2>
+            <p>Sekolah MI didirikan pada tahun 2000 dengan tujuan memberikan pendidikan berkualitas untuk anak-anak.</p>
+
+            <h3>Visi dan Misi</h3>
+            <p><strong>Visi:</strong> Madrasah ibtidaiyah Sidamulya adalah seduah lembaga pendidikan yang lebih mendepankan pendidikan yang religius sehingga memiliki visi sebagai berikut:</p>
+            <p><strong>"Terwujudnya Peserta Didik yang Berakhlaq Robbani, Berprestasi dan Berwawasan Lingkungan</strong></p>
+            <p><strong>Indikator dan visi tersebut adalah:</strong></p>
+            <p><strong>1.Bertutur kata, berperilaku dan besikap berdasarkan syariat Islam dalam kehidupan sehari-hari</strong></p>
+            <p><strong>2.Memiliki daya saing yang tinggi untuk memasuki jenjang yang lebih tinggi</strong></p>
+            <p><strong>3.Mampu meraih kejuaraan dalam berbagai even lomba baik bidang akademis maupun non akademis.</strong></p>
+            <p><strong>4.Memiliki kemandirian dalam kehidupan masyarakat</strong></p>
+            <p><strong>5.Memiliki kepedulian terhadap pelestarian lingkungan dan pencegahan kerusakan lingkungan</strong></p>
+            <p><strong>Misi:</strong></p>
+            <p><strong>1.Menciptakan lingkungan madrasah yang sehat sekaligus sebagai miniatur masyarakat Islami (menjadikan madrasah sebagai laboratorium keagamaan)</strong></p>
+            <p><strong>2.Melaksakan pembelajaran yang aktif, kreatif, efektif dan menyenangkan yang berbasis pelestarian fungsi lingkungan.</strong></p>
+            <p><strong>3.memberikan wadah kepada siswa guna mengenali potensi dari sejak dini dan mengembangkannya secara optimal.</strong></p>
+            <p><strong>4.melaksakan pembiasaan siswa berakhlaqul karimah dan pembiasaan mencegah terjadinya pencemaran dan kerusakan lingkungan.</strong></p>
+        
+
+            <h3>Struktur Organisasi</h3>
+            <div class="container text-center">
+                <!-- Title -->
+                <div class="title">
+                  <h2>Struktur Organisasi Komite Sekolah</h2>
+                  <p>Sekolah: MIS Sidamulya - Padaerang | Tahun Ajaran: 2024/2025</p>
+                </div>
+            
+                <!-- Top Section (Sumber Ilmu) -->
+                <div class="row justify-content-center">
+                  <div class="col-12 col-md-4 col-lg-3 structure-box">
+                    <div class="image-container">
+                    </div>
+                    <p><strong>SUMBER ILMU</strong></p>
+                  </div>
+                </div>
+                <div class="line"></div>
+            
+                <!-- Ketua Komite -->
+                <div class="row justify-content-center">
+                  <div class="col-12 col-md-6 col-lg-4 structure-box">
+                    <div class="image-container">
+                    </div>
+                    <p><strong>KETUA KOMITE</strong></p>
+                    <p>WARIDI</p>
+                  </div>
+                </div>
+                <div class="line"></div>
+            
+                <!-- Sekretaris, Kepala Madrasah, Bendahara -->
+                <div class="row">
+                  <div class="col-12 col-sm-6 col-md-4 structure-box">
+                    <div class="image-container">
+                    </div>
+                    <p><strong>SEKRETARIS</strong></p>
+                    <p>HENI APRIYENI</p>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 structure-box">
+                    <div class="image-container">
+                    </div>
+                    <p><strong>KEPALA MADRASAH</strong></p>
+                    <p>AGUS SYARIPUDIN, S.Pd.I</p>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 structure-box">
+                    <div class="image-container">
+                    </div>
+                    <p><strong>BENDAHARA</strong></p>
+                    <p>ROSPIN SUMARA</p>
+                  </div>
+                </div>
+            
+                <!-- Seksi / Bidang -->
+                <div class="row justify-content-center mt-4">
+                  <div class="col-12 structure-box">
+                    <p><strong>SEKSI / BIDANG</strong></p>
+                  </div>
+                </div>
+                <div class="horizontal-line"></div>
+            
+                <!-- Seksi Bidang Roles -->
+                <div class="row">
+                  <div class="col-12 col-sm-6 col-md-3 structure-box">
+                    <div class="image-container">
+                    </div>
+                    <p><strong>Pengendali Kualitas Pelayanan Pendidikan</strong></p>
+                    <p>HAYATI</p>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-3 structure-box">
+                    <div class="image-container">
+                    </div>
+                    <p><strong>Pengelolaan Dana Masyarakat</strong></p>
+                    <p>OSYATI</p>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-3 structure-box">
+                    <div class="image-container">
+                    </div>
+                    <p><strong>Penggalian Sumber Daya Madrasah</strong></p>
+                    <p>SATIMIN</p>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-3 structure-box">
+                    <div class="image-container">
+                    </div>
+                    <p><strong>Jaringan Kerjasama</strong></p>
+                    <p>RASWAN</p>
+                  </div>
+                </div>
+              </div>
+            
+        <hr>
+        <div class="container text-center my-4">
+            <!-- Judul -->
+            <div class="bg-success text-white py-3 mb-4">
+              <h2 class="mb-1">Struktur Organisasi Madrasah</h2>
+              <p class="mb-0">MIS Sidamulya Kec. Padaerang | Tahun Ajaran: 2024/2025</p>
+            </div>
+        
+            <!-- Kakan Kemenag -->
+            <div class="row justify-content-center mb-3">
+              <div class="col-12 col-md-4 border p-3 rounded bg-light">
+                <h6 class="font-weight-bold">KAKANKEMENAG KAB. PANGANDARAN</h6>
+                <p class="mb-0">Dr. H. SUPRIANA, M.Pd.</p>
+              </div>
+            </div>
+        
+            <!-- Garis dari Kakan Kemenag ke bawah -->
+            <div class="row">
+              <div class="col-12 d-flex justify-content-center">
+                <div class="border-left border-dark" style="height: 20px;"></div>
+              </div>
+            </div>
+        
+            <!-- Kepala Madrasah & Ketua Komite -->
+            <div class="row">
+              <div class="col-5 col-md-5 border p-3 rounded bg-light">
+                <h6 class="font-weight-bold">KEPALA MADRASAH</h6>
+                <p class="mb-0">AGUS SYARIPUDIN, S.Pd.I</p>
+              </div>
+              <div class="col-2 d-flex align-items-center justify-content-center">
+                <div class="border-top border-dark w-100"></div>
+              </div>
+              <div class="col-5 col-md-5 border p-3 rounded bg-light">
+                <h6 class="font-weight-bold">KETUA KOMITE</h6>
+                <p class="mb-0">WARIDI</p>
+              </div>
+            </div>
+        
+            <!-- Garis dari Kepala Madrasah dan Ketua Komite ke Dewan Guru -->
+            <div class="row">
+              <div class="col-6 d-flex justify-content-center">
+                <div class="border-left border-dark" style="height: 20px;"></div>
+              </div>
+              <div class="col-6 d-flex justify-content-center">
+                <div class="border-left border-dark" style="height: 20px;"></div>
+              </div>
+            </div>
+        
+            <!-- Dewan Guru -->
+            <div class="row justify-content-center mb-3">
+              <div class="col-12 col-md-4 border p-3 rounded bg-light">
+                <h6 class="font-weight-bold">DEWAN GURU</h6>
+              </div>
+            </div>
+        
+            <!-- Garis dari Dewan Guru ke bawah -->
+            <div class="row">
+              <div class="col-12 d-flex justify-content-center">
+                <div class="border-left border-dark" style="height: 20px;"></div>
+              </div>
+            </div>
+        
+            <!-- Unit Perpustakaan & Operator Madrasah -->
+            <div class="row">
+              <div class="col-5 col-md-5 border p-3 rounded bg-light">
+                <h6 class="font-weight-bold">UNIT PERPUSTAKAAN</h6>
+                <p class="mb-0">TATI HAYATUN, S.Pd.I</p>
+              </div>
+              <div class="col-2 d-flex align-items-center justify-content-center">
+                <div class="border-top border-dark w-100"></div>
+              </div>
+              <div class="col-5 col-md-5 border p-3 rounded bg-light">
+                <h6 class="font-weight-bold">OPERATOR MADRASAH</h6>
+                <p class="mb-0">CURTIWI, S.Pd.I</p>
+              </div>
+            </div>
+        
+            <!-- Garis tambahan -->
+            <div class="row">
+              <div class="col-6 d-flex justify-content-center">
+                <div class="border-left border-dark" style="height: 20px;"></div>
+              </div>
+              <div class="col-6 d-flex justify-content-center">
+                <div class="border-left border-dark" style="height: 20px;"></div>
+              </div>
+            </div>
+        
+            <!-- Guru Kelas -->
+            <div class="row">
+              <div class="col-4 border p-3 rounded bg-light">
+                <h6 class="font-weight-bold">GURU KELAS 1 & 2</h6>
+                <p class="mb-0">SOPIAH</p>
+              </div>
+              <div class="col-4 border p-3 rounded bg-light">
+                <h6 class="font-weight-bold">GURU KELAS 3</h6>
+                <p class="mb-0">IIR KHOERIYAH NUR AJIDAH, S.Pd.I</p>
+              </div>
+              <div class="col-4 border p-3 rounded bg-light">
+                <h6 class="font-weight-bold">GURU KELAS 4</h6>
+                <p class="mb-0">CURTIWI, S.Pd.I</p>
+              </div>
+            </div>
+        
+            <!-- Guru Tambahan -->
+            <div class="row">
+              <div class="col-4 border p-3 rounded bg-light">
+                <h6 class="font-weight-bold">GURU KELAS 5</h6>
+                <p class="mb-0">TATI HAYATUN, S.Pd.I</p>
+              </div>
+              <div class="col-4 border p-3 rounded bg-light">
+                <h6 class="font-weight-bold">GURU KELAS 6</h6>
+                <p class="mb-0">NUNUNG NURHADI, S.Pd.I</p>
+              </div>
+              <div class="col-4 border p-3 rounded bg-light">
+                <h6 class="font-weight-bold">GURU PJOK</h6>
+                <p class="mb-0">PUJA MULYONO, S.Pd</p>
+              </div>
+            </div>
+        
+            <!-- Siswa & Masyarakat -->
+            <div class="row">
+              <div class="col-6 border p-3 rounded bg-light">
+                <h6 class="font-weight-bold">SISWA</h6>
+              </div>
+              <div class="col-6 border p-3 rounded bg-light">
+                <h6 class="font-weight-bold">MASYARAKAT</h6>
+              </div>
+            </div>
+          </div>
+        
+
+            <h3>Fasilitas Sekolah</h3>
+            <p>Kami memiliki fasilitas seperti perpustakaan, laboratorium komputer, dan taman bermain yang mendukung proses belajar mengajar.</p>
+
+            <!-- Google Maps dengan marker -->
+            <h3>Lokasi Sekolah</h3>
+            <p>Berikut adalah lokasi sekolah kami:</p>
+            <div id="map"></div>
+
+            <h3>Prestasi Sekolah</h3>
+            <p>Kami bangga telah meraih berbagai penghargaan di tingkat lokal dan nasional dalam bidang akademik dan non-akademik.</p>
+        </div>
+    </div>
+
+    <!-- Script Google Maps API -->
+    <script>
+        function initMap() {
+            // Lokasi pusat peta (latitude, longitude)
+            const lokasiSekolah = { lat: -7.561185, lng: 108.693421 }; // Ganti dengan koordinat lokasi Anda
+
+            // Buat peta dan atur posisi serta zoom
+            const map = new google.maps.Map(document.getElementById("map"), {
+                zoom: 15,
+                center: lokasiSekolah,
+            });
+
+            // Tambahkan marker di peta
+            const marker = new google.maps.Marker({
+                position: lokasiSekolah,
+                map: map,
+                title: "Sekolah MI Sidamulya"
+            });
+        }
+    </script>
+
+    <!-- Tambahkan Google Maps API dengan API Key Anda -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBcL1I8EXxOZwBCCPYUd-dwHHygqSxJEvI&callback=initMap&disableDefaultUI=true" async defer></script>
+
+    <!-- Bootstrap JS dan dependensi -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>
